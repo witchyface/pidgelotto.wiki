@@ -2,7 +2,7 @@
 
 🐦 Pidgelotto – Minecraft Lottery Mod
 
-**Pidgelotto** is a lightweight and fun lottery plugin for Minecraft, built with the Fabric modding framework. It brings a simple in-game lottery experience for players to participate in, with random winners and configurable rewards!
+**Pidgelotto** is a lightweight and fun lottery Fabric server mod for Minecraft. It brings a simple in-game lottery experience for players to participate in, with random winners and configurable rewards!
 
 ---
 
@@ -19,12 +19,14 @@
 ---
 ### 🛠️ Requirements
 
-- Minecraft: 1.XX.X (update based on actual version)
+- Minecraft: 1.21.1
 - Fabric Loader
 - Java 17+
 
 
 ### 📑 Getting Started
+
+_NB: This mod is server-side only. It will not run client-side._
 
 1. Place the mod in your `mods/` folder
 2. Configure any optional settings (if available)
