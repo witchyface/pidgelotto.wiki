@@ -16,3 +16,18 @@
 
 > Easy to set up, fun to play – *Pidgelotto adds a buzz to your server economy!*
 
+---
+### 🛠️ Requirements
+
+- Minecraft: 1.XX.X (update based on actual version)
+- Fabric Loader
+- Java 17+
+
+
+### 📑 Getting Started
+
+1. Place the mod in your `mods/` folder
+2. Configure any optional settings (if available)
+3. Launch your server
+4. Let the games begin!
+
