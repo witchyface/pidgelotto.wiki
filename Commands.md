@@ -21,6 +21,9 @@ Below you'll find a list of the Commands and their associated Permissions for li
 - **/pidgelotto draw**: Draw/Run Command. Used by an admin to forcibly start a lottery, if one is not already running. 
 
     > **Permission Node:** _pidgelotto.admin.draw_
+- **/pidgelotto reload**: Reload Command. Used by an admin to reload the mod in order to apply configuration changes. 
+
+    > **Permission Node:** _pidgelotto.admin.draw_
 - **/pidgelotto stop**: Stop/End Command. Used by an admin to forcibly end a lottery, if one is running. 
 
     > **Permission Node:** _pidgelotto.admin.stop_
