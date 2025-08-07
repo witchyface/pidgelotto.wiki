@@ -16,7 +16,7 @@ The name Pidgelotto is a portmanteau of the words 'Pidgeotto' and 'Lotto'. I alw
 - Customize rewards and odds
 - Encourage player engagement with exciting prize pools!
 
-> Easy to set up, fun to play – *Pidgelotto adds a buzz to your server economy!*
+> Easy to set up, fun to play – *Pidgelotto adds a fresh gust of wind to your server!*
 
 ---
 ### 🛠️ Requirements
