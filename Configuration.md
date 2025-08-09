@@ -12,3 +12,5 @@
 
 # Example Config
 
+<img width="1718" height="886" alt="image" src="https://github.com/user-attachments/assets/24d22c91-7833-44b9-a94d-92a78640916d" />
+
