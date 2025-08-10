@@ -27,7 +27,7 @@ The name Pidgelotto is a portmanteau of the words 'Pidgeotto' and 'Lotto'. I alw
 
 ### 📑 Getting Started
 
-_NB: This mod is server-side only. It will not run client-side._
+_NB: This mod is server-side only. It is not intended to be run client-side or for Single Player. Do so at your own behest._
 
 1. Place the mod in your `mods` folder
 2. Configure any optional settings.
