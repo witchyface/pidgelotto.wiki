@@ -4,6 +4,8 @@
 
 * Automated Lottery System
 
+* Extremely Customisable Messaging
+
 * Customisable Rewards
 
 * Per-Player Notification System
